@@ -4,7 +4,7 @@
 <!-- Typing line --> <a href="https://github.com/PLACEHOLDER-USERNAME"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7F5AF0&center=true&vCenter=true&width=700&lines=Creative+Full-Stack+Engineer;Design+%2B+AI+%2B+Technology;Next-gen+UI+%7C+AI+Tools+%7C+3D;Let's+build+something+intelligent" alt="Typing SVG" /> </a>
 <!-- Quick links --> <p> <a href="https://PLACEHOLDER-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a> <a href="https://linkedin.com/in/PLACEHOLDER"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:PLACEHOLDER@EMAIL.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://x.com/PLACEHOLDER"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a> </p>
 </div>
-Hi, I'm PLACEHOLDER NAME 👋
+Hi, I'm Jovan Vojinovic 👋
 Creative Full-Stack Engineer blending design, AI, and technology to create intelligent, human-like interfaces. 🧠
 
 I care about next-gen UI, AI tools, and 3D — the place where a good product feels alive.
