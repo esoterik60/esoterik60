@@ -1,4 +1,4 @@
-!-- Creative Dev — GitHub profile README template How to use: 1. Make a new public repo with the same name as your GitHub username. 2. Put this file in it as README.md. 3. Replace every PLACEHOLDER with your own data. 4. Look at the result on your profile page. -->
+
 <div align="center">
 <!-- Banner --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=PLACEHOLDER%20NAME&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Creative%20Full-Stack%20Engineer&descAlignY=55&descSize=20" width="100%"/>
 <!-- Typing line --> <a href="https://github.com/PLACEHOLDER-USERNAME"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7F5AF0&center=true&vCenter=true&width=700&lines=Creative+Full-Stack+Engineer;Design+%2B+AI+%2B+Technology;Next-gen+UI+%7C+AI+Tools+%7C+3D;Let's+build+something+intelligent" alt="Typing SVG" /> </a>
